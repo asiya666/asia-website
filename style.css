@@ -1,0 +1,132 @@
+
+
+nav{
+  background:#c27ba0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  text-align: center;
+}
+
+.logo{
+  color:rgb(240, 241, 242);
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  text-align: center;
+  gap:20px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  text-align: center;
+}
+
+section{
+  padding:40px 20px;
+  
+}
+#home{
+  text-align: center;
+}
+.home img{
+  width:140px;
+  border-radius:50%;
+  margin-bottom:10px;
+}
+
+#about p{
+  max-width:700px;
+  margin:10px 0;
+  
+  
+}
+#About p{
+  text-align: left;
+}
+
+
+
+
+.download{
+  margin-top:20px;
+}
+
+.btn{
+  background:#c27ba0;
+  color:white;
+  padding:10px 20px;
+  text-decoration:none;
+  border-radius:5px;
+}
+
+
+
+#skills ul{
+  list-style:none;
+  
+}
+
+
+#skills li{
+  margin:5px 0;
+}
+#skills{
+    text-align: left;
+}
+
+.project{
+  background:#e52c8f;
+  max-width:600px;
+  margin:15px 0;
+  text-align: left;
+  padding:15px;
+  border-radius:6px;
+}
+
+footer {
+  background: #ea42ba;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+}
+
+footer p {
+  margin: 10px 0;
+}
+
+.social-links {
+  margin: 15px 0;
+}
+
+.social-links a {
+  color: white;
+  font-size: 22px;
+  margin: 0 12px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #1da1f2;
+  transform: scale(1.2);
+.date{
+  margin-top:10px;
+  font-size:14px;
+}
+}
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  section {
+    padding: 20px;
+  }
+}
